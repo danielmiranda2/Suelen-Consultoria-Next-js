@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+/* ===============================
+   THEME
+================================ */
+@theme {
+    --font-sans: 'Poppins', sans-serif;
+}
+
+/* ===============================
+   RESET BÁSICO
+================================ */
+html,
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+/* ===============================
+   FUNDO GLOBAL (CONTROLE TOTAL)
+================================ */
+html,
+body {
+    background:
+        radial-gradient(
+            1200px 600px at 50% -200px,
+            rgba(255, 255, 255, 0.6),
+            transparent 70%
+        ),
+        linear-gradient(
+            180deg,
+            #efeee8 0%,
+            #ebeae4 60%,
+            #efeee8 100%
+        ) !important;
+
+    color: #111111;
+    font-family: var(--font-sans);
+    font-size: 0.875rem; /* text-sm */
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+/* ===============================
+   BLOQUEIO DE FUNDOS FANTASMAS
+================================ */
+html::before,
+html::after,
+body::before,
+body::after {
+    content: none !important;
+    background: none !important;
+}
+
+/* ===============================
+   ELEMENTOS BASE
+================================ */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* ===============================
+   COMPONENTES
+================================ */
+@layer components {
+
+    /* Glassmorphism adaptado para fundo claro */
+    .glass {
+        background-color: rgba(255, 255, 255, 0.55);
+        border: 1px solid rgba(0, 0, 0, 0.06);
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+    }
+
+    /* Botão padrão */
+    .btn {
+        cursor: pointer;
+        border-radius: 9999px;
+        padding: 0.625rem 2rem;
+        font-weight: 500;
+        background-color: #111111;
+        color: #efeee8;
+        transition: opacity 0.2s ease, transform 0.1s ease;
+    }
+
+    .btn:hover {
+        opacity: 0.9;
+    }
+
+    .btn:active {
+        transform: scale(0.98);
+    }
+}
+
+@layer utilities {
+    .text-default {
+        color: #111111;
+    }
+
+    .text-muted {
+        color: #555555;
+    }
+
+    .text-inverse {
+        color: #efeee8;
+    }
+    .scroll-hidden {
+    scrollbar-width: none;          /* Firefox */
+    -ms-overflow-style: none;       /* IE/Edge antigo */
+  }
+  .scroll-hidden::-webkit-scrollbar {
+    display: none;                  /* Chrome, Safari */
+  }
+}
