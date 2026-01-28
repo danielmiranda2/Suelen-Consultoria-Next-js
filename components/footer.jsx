@@ -16,7 +16,7 @@ export default function Footer() {
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
         >
-            <a href="https://prebuiltui.com?utm_source=genesis">
+            <a href="/">
                 <Image src='/assets/logo-foot.png' alt='logo' className='h-16 w-auto' width={205} height={48} />
             </a>
 
@@ -34,7 +34,7 @@ export default function Footer() {
                 className="hover:-translate-y-0.5 text-black transition-all duration-300">
                     <FacebookLogoIcon className="w-9 h-9" />
                 </a>
-                <a href="https://api.whatsapp.com/send/?phone=5521979953826&text&type=phone_number&app_absent=0" 
+                <a href="https://api.whatsapp.com/send/?phone=5521979953826&text=Olá, Suelen. Gostaria da sua ajuda para a transformação da minha imagem!"
                 className="hover:-translate-y-0.5 text-black transition-all duration-300"
                 target="_blank"
                 rel="noopener noreferrer">

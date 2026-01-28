@@ -1,9 +1,11 @@
 import SectionTitle from "@/components/section-title";
-import { CheckIcon, SparklesIcon, HeartHandshakeIcon,BriefcaseIcon, CrownIcon, ArchiveIcon, MonitorSmartphoneIcon} from "lucide-react";
+import { CheckIcon, SparklesIcon, HeartHandshakeIcon, CrownIcon, ArchiveIcon, MonitorSmartphoneIcon} from "lucide-react";
 import { 
     PaletteIcon,  
     ShoppingBagIcon, 
-    DressIcon, 
+    DressIcon,
+    CoatHangerIcon,
+    WhatsappLogoIcon 
 } from "@phosphor-icons/react";
 import { motion } from "framer-motion";
 import { useRef } from "react";
@@ -58,7 +60,7 @@ export default function PricingPlans() {
     ]
   },
   {
-    icon: DressIcon,
+    icon: CoatHangerIcon,
     title: "Montagem de Looks",
     price: "R$ 400",
     ButonText: '',
@@ -128,7 +130,7 @@ export default function PricingPlans() {
       "Personal Shopping (4h)",
       "1 mês de suporte via WhatsApp"
     ]
-  }
+  },
 ];
 
     return (
@@ -167,15 +169,23 @@ export default function PricingPlans() {
         {item.description}
     </p>
 
-    <button
-        className={`mt-6 w-full btn ${
-            item.mostPopular ? "bg-white text-gray-800" : "glass"
-        }`}
+    <a href={`https://api.whatsapp.com/send/?phone=5521979953826&text=${encodeURIComponent(
+    `Olá, Suelen. Gostaria de saber mais sobre o serviço de ${item.title}.`
+  )}`}  target="_blank"
+        rel="noopener noreferrer"
+        className={`btn max-md:w-full glass py-3
+    flex items-center justify-center gap-2
+    text-center
+    transition-all duration-300 ease-out
+    hover:bg-green-500/5 hover:text-green-700
+    hover:shadow-md ${
+    item.mostPopular ? "bg-white text-gray-800" : "glass"
+  }`}
     >
-        {item.buttonText ?? "Quero agendar"}
-    </button>
+      <WhatsappLogoIcon size={18} weight="fill" />
+        {item.buttonText ?? "Falar com Suelen"}
+    </a>
 </div>
-
                         <div className="mt-6 flex flex-col gap-2 flex-1">
                             {item.features.map((feature, i) => (
                                 <div key={i} className="flex items-start gap-2">

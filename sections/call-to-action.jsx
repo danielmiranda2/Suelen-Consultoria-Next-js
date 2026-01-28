@@ -33,10 +33,15 @@ export default function CallToAction() {
             </motion.p>
 
             <motion.a
-                href='https://api.whatsapp.com/send/?phone=5521979953826&text&type=phone_number&app_absent=0'
+                href='https://api.whatsapp.com/send/?phone=5521979953826&text=Olá, Suelen. Gostaria da sua ajuda para a transformação da minha imagem!'
                 target='_blank'
                 rel='noopener noreferrer'
-                className="btn glass flex items-center gap-2 mt-8"
+                className="btn max-md:w-full glass py-3
+                      flex items-center justify-center gap-2
+                      text-center
+                      transition-all duration-300 ease-out
+                      hover:bg-green-500/5 hover:text-green-700
+                      hover:shadow-md gap-2 mt-8"
                 initial={{ y: 80, opacity: 0 }}
                 whileInView={{ y: 0, opacity: 1 }}
                 viewport={{ once: true }}

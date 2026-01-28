@@ -1,4 +1,5 @@
 import { ArrowDownWideNarrow  } from "lucide-react";
+import {    WhatsappLogoIcon } from "@phosphor-icons/react";
 import { motion } from "framer-motion";
 import Link from "next/link";
 
@@ -48,20 +49,44 @@ export default function HeroSection() {
                     viewport={{ once: true }}
                     transition={{ type: "spring", stiffness: 320, damping: 70, mass: 1 }}
                 >
+                    
                     <a
-                      href="https://api.whatsapp.com/send/?phone=5521979953826&text&type=phone_number&app_absent=0"
+                    
+                      href='https://api.whatsapp.com/send/?phone=5521979953826&text=Olá, Suelen. Gostaria da sua ajuda para a transformação da minha imagem!'
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="btn max-md:w-full glass py-3 text-center"
+                      className=" btn max-md:w-full glass py-3
+                      flex items-center justify-center gap-2
+                      text-center
+                      transition-all duration-300 ease-out
+                      hover:bg-green-500/5 hover:text-green-700
+                      hover:shadow-md"
                       >
+                         <WhatsappLogoIcon size={16} weight="fill" className="shrink-0" />
                             Falar com Suelen
                     </a>
                     <Link
                     href="/#etapas"
-                    className="btn max-md:w-full glass flex items-center justify-center gap-2 py-3"
+                    className="  relative overflow-hidden
+                    btn max-md:w-full glass py-3
+                    flex items-center justify-center
+                    transition-all duration-300 ease-out
+                    group"
                     >
-                    <ArrowDownWideNarrow className="size-4.5" />
-                        Ver como funciona
+                    <span
+                      className="transition-all duration-300 ease-out
+                        group-hover:opacity-0
+                        group-hover:-translate-y-2"
+                    >
+                      Ver como funciona
+                    </span>
+                    <ArrowDownWideNarrow className="absolute
+      size-4.5
+      opacity-0
+      translate-y-2
+      transition-all duration-300 ease-out
+      group-hover:opacity-100
+      group-hover:translate-y-0" />
                     </Link>
                 </motion.div>
             </motion.section>

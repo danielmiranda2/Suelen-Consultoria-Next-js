@@ -1,41 +1,81 @@
-# Genesis – AI Agent SaaS Template
-#### Preview
+# Suelen Velasco – Consultoria de Imagem
 
- - [Demo](https://themewagon.github.io/genesis-nextjs/)
+Site institucional desenvolvido para apresentar os serviços de **Consultoria de Imagem e Estilo da Suelen Velasco**, com foco em identidade, posicionamento e conversão através de uma experiência visual elegante e acolhedora.
 
-#### Download
- - [Download from ThemeWagon](https://themewagon.com/themes/genesis-nextjs/)
+O projeto valoriza animações suaves, layout responsivo e chamadas estratégicas para contato via WhatsApp.
 
-## Getting Started
+---
 
-1. Clone Repository
-```
-git clone https://github.com/themewagon/genesis-nextjs.git
-```
-2. Install Dependencies
-```
-npm i
-```
-3. Run the development server:
+## 🔗 Preview
 
+- [Demo](https://seu-link-aqui.vercel.app)
+
+---
+
+## 🛠️ Tecnologias
+
+- **Next.js (App Router)**
+- **React**
+- **Tailwind CSS**
+- **Framer Motion**
+- **Lucide React**
+- **Phosphor Icons**
+- **Vercel (deploy)**
+
+---
+
+## 🚀 Como rodar o projeto
+
+### 1. Clonar o repositório
 ```bash
+git clone https://github.com/danielmiranda2/Suelen-Consultoria-Next-js
+2. Instalar as dependências
+npm install
+3. Rodar o servidor de desenvolvimento
 npm run dev
-# or
+# ou
 yarn dev
-# or
+# ou
 pnpm dev
-# or
-bun dev
-```
+A aplicação estará disponível em:
+👉 http://suelenvelasco.com.br
 
-## Author 
-```
-Design and code is completely written by PrebuiltUI and development team. 
-```
+📁 Estrutura
+app/           → páginas e layouts (Next App Router)
+components/    → componentes reutilizáveis
+sections/      → seções da landing page
+assets/        → imagens e mídias
+styles/        → estilos globais
+📱 Funcionalidades
+Apresentação dos serviços de consultoria
 
-## License
+Cards de serviços com altura padronizada
 
- - Design and Code is Copyright &copy; <a href="https://prebuiltui.com/?utm_source=genesis" target="_blank">PrebuiltUI</a>
- - Licensed cover under [MIT]
- - Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
+Animações suaves com Framer Motion
+
+CTA direto para WhatsApp com mensagens personalizadas
+
+Layout 100% responsivo
+
+Ícones e identidade visual alinhados à marca
+
+👩‍💼 Cliente
+Suelen Velasco
+Consultora de Imagem & Estilo
+
+Instagram:
+👉 https://www.instagram.com/suelenvelasconsultoria
+
+👨‍💻 Desenvolvimento
+Design e desenvolvimento:
+Daniel Miranda
+📄 Licença
+Este projeto é uma adaptação personalizada de um template originalmente distribuído sob licença MIT.
+
+Template base: PrebuiltUI
+
+Distribuição original: ThemeWagon
+
+Customização, identidade visual e conteúdo: exclusivos para
+Suelen Velasco – Consultoria de Imagem
 

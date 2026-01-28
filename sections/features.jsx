@@ -1,14 +1,12 @@
 import SectionTitle from "@/components/section-title";
 import { LaptopMinimalCheck, MonitorSmartphone, Handbag, Shirt, ZapIcon } from "lucide-react";
 import { 
-    PaletteIcon, 
-    DeviceMobileCameraIcon, 
+    PaletteIcon,  
     ShoppingBagIcon, 
     DressIcon, 
     RulerIcon, 
-    SparkleIcon, 
-    SuitcaseRollingIcon, 
-    CameraIcon, 
+    CoatHangerIcon, 
+    TShirtIcon, 
     WindIcon 
 } from "@phosphor-icons/react";
 import { motion } from "framer-motion";
@@ -41,13 +39,18 @@ export default function Features() {
         },
         {
             icon: WindIcon, 
-            title: "Close Detox",
+            title: "Closet Detox",
             description: "Organização e otimização do guarda-roupa: mantemos o que faz sentido e liberamos o que não te serve mais. Além de montar looks e criar uma lista de novas compras.",
         },
         {
             icon: ShoppingBagIcon,
             title: "Personal Shopping",
             description: "Curadoria assertiva de peças para renovar seu closet sem desperdícios.",
+        },
+        {
+            icon: CoatHangerIcon,
+            title: "Montagem de Looks",
+            description: "Transformamos seu guarda-roupa em um universo de possibilidades, criando combinações inteligentes, práticas e alinhadas ao seu estilo — como fazer compras dentro do próprio closet.",
         },
     ];
 
@@ -84,7 +87,7 @@ export default function Features() {
                         <h3 className="text-base font-medium">
                             {feature.title}
                         </h3>
-                        <p className="text-black-100 max-h-20 overflow-y-auto pr-1 scroll-hidden">
+                        <p className="text-neutral-700 text-sm leading-relaxedscroll-hidden">
                             {feature.description}
                         </p>
                     </motion.div>

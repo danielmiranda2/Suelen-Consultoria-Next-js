@@ -53,7 +53,7 @@ export default function Navbar() {
                             {link.name}
                         </Link>
                     ))}
-                    <Link href='https://api.whatsapp.com/send/?phone=5521979953826&text&type=phone_number&app_absent=0'                        
+                    <Link href='https://api.whatsapp.com/send/?phone=5521979953826&text=Olá, Suelen. Gostaria da sua ajuda para a transformação da minha imagem!'                        
             className='btn glass transition-all duration-300 hover:bg-white/30 hover:backdrop-blur-xl hover:text-black'                    
                 target='_blank'
                 rel='noopener noreferrer'>              
@@ -73,7 +73,7 @@ export default function Navbar() {
                     </Link>
                 ))}
                       
-                <Link href='https://api.whatsapp.com/send/?phone=5521979953826&text&type=phone_number&app_absent=0'
+                <Link href='https://api.whatsapp.com/send/?phone=5521979953826&text=Olá, Suelen. Gostaria da sua ajuda para a transformação da minha imagem!'
                  target='_blank'
                  rel='noopener noreferrer'
                  className='btn glass transition-all duration-300 hover:bg-white/30 hover:backdrop-blur-xl hover:text-black' onClick={() => setIsOpen(false)}>
